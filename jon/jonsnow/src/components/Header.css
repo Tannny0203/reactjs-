@@ -1,0 +1,32 @@
+
+nav a {
+  text-decoration: none;
+  color: rgba(58, 42, 239, 0.792);      
+  margin: 0 18px;       
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+header span{
+    color: rgba(58, 42, 239, 0.792);
+}
+nav a:hover {
+  color: #d68cff;       
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: white;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo {
+  width: 50px;
+}
+.spanlink a{
+    text-decoration: none;
+}

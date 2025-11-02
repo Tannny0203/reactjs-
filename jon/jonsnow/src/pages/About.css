@@ -1,0 +1,151 @@
+.about-page {
+  font-family: Arial, sans-serif;
+  
+}
+
+
+
+.hero-section {
+  position: relative;
+  height: 70vh;
+  background-image: url("/img/Tower.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Purple Overlay */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(58, 42, 239, 0.55); /* Adjust opacity here */
+  z-index: 1;
+}
+
+/* Ensure text appears above overlay */
+.hero-section * {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+
+.hero-content {
+  position: relative;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+
+.hero-btn {
+  background: rgba(255, 255, 255, 0.85); 
+  border: none;
+  padding: 12px 28px;
+  color: rgba(58, 42, 239, 0.85);
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: rgba(58, 42, 239, 1);
+  transform: scale(1.05);
+  color: white;
+}
+
+.mission-section {
+  padding: 60px 10%;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.mission-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 18px;
+  color: rgba(58, 42, 239, 0.85); 
+  font-weight: 700;
+}
+
+.mission-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: auto;
+  color: #444;
+}
+
+.why-choose-us {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.why-choose-us h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: rgba(58, 42, 239, 0.85); 
+  font-weight: 700;
+}
+
+.choose-list {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.choose-item h3 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: #222;
+  font-weight: 600;
+}
+
+.choose-item p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+
+@media (min-width: 900px) {
+  .choose-list {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .choose-item {
+    width: 30%;
+  }
+}

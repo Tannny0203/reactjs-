@@ -1,0 +1,374 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    width: 100%;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+
+header img {
+    height: 50px;
+    width: 50px;
+    margin-right: 10px;
+}
+
+header span {
+
+    font-size: 20px;
+    font-weight: bold;
+    color: blueviolet;
+}
+
+.header span a {
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li {
+    line-height: 60px;
+    font-size: 15px;
+    color: blueviolet;
+    cursor: pointer;
+}
+
+.section1 {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(119, 123, 216, 0.7), rgba(49, 29, 231, 0.8)),
+        url("img/limmg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 40px;
+}
+
+.section1 article h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+}
+
+.section1 article p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.section1 article input {
+    margin-top: 40px;
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    color: blueviolet;
+    background-color: #fff;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.bete{
+    background: rgba(58, 42, 239, 1);
+    transform: scale(1.05);
+    color: white;
+
+}
+
+.section2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 100px;
+    gap: 40px;
+}
+
+.section2 .div1 img {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.section2 .div2 h1 {
+    font-size: 40px;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
+
+.section2 .div2 p {
+    font-size: 15px;
+    line-height: 28px;
+    color: rgb(105, 105, 105);
+}
+
+
+.section3 {
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(rgba(119, 123, 216, 0.7), rgba(49, 29, 231, 0.8)),
+        url("img/Hong Kong street photography.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.section3 article h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.section3 article p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.section3 article input {
+    width: 150px;
+    height: 40px;
+    border-radius: 30px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.section3 .button1 {
+    background: #fff;
+    color: blueviolet;
+    border: 2px solid black;
+}
+
+.section3 .button2 {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+
+.section4 {
+    text-align: center;
+    padding: 60px 100px;
+    border-bottom: 2px solid #ddd;
+}
+
+.section4 .s4a1 h1 {
+    font-size: 40px;
+    color: blueviolet;
+    margin-bottom: 20px;
+    font-weight: lighter;
+}
+
+.section4 .s4a1 p {
+    font-size: 15px;
+    line-height: 28px;
+    color: rgb(105, 105, 105);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.advantages {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 30px;
+}
+
+.advantage {
+    flex: 1;
+    padding: 20px;
+}
+
+.advantage img {
+    height: 70px;
+    width: 70px;
+    margin-bottom: 20px;
+}
+
+.advantage h1 {
+    font-size: 25px;
+    color: blueviolet;
+    margin-bottom: 15px;
+    font-weight: lighter;
+}
+
+.advantage p {
+    font-size: 15px;
+    line-height: 26px;
+    color: rgb(105, 105, 105);
+}
+
+
+.section5 {
+    width: 100%;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.section5 h1 {
+    color: blueviolet;
+    font-weight: normal;
+    position: absolute;
+    left: 650px;
+
+}
+
+.gallery {
+    padding-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.section6 {
+    background-color: rgba(58, 42, 239, 0.792);
+    height: 130px;
+    position: relative;
+}
+
+.section6 h1 {
+    color: white;
+    position: absolute;
+    font-weight: lighter;
+    top: 20px;
+    left: 400px;
+}
+
+.section6 p {
+    color: white;
+    position: absolute;
+    left: 395px;
+    font-weight: lighter;
+    padding-top: 40px;
+    font-size: small;
+}
+
+.section6 input {
+    top: 40px;
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    position: absolute;
+    color: blueviolet;
+    background-color: #fff;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    left: 1000px;
+}
+
+.section6 img {
+    height: 60px;
+    width: 60px;
+    position: absolute;
+    left: 300px;
+    top: 20px;
+}
+
+.section7 {
+    width: 100%;
+    padding: 60px 100px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #f9f9f9;
+}
+
+.section7 article {
+    flex: 1;
+}
+
+.section7 article h1 {
+    font-size: 35px;
+    color: blueviolet;
+    margin-bottom: 20px;
+    font-weight: lighter;
+}
+
+.section7 .contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #555;
+}
+
+.section7 .contact-item img {
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+
+.section7 iframe {
+    flex: 1;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    height: 70px;
+    background-color: rgba(58, 42, 239, 0.792);
+    position: relative;
+}
+
+footer span {
+    color: white;
+    position: absolute;
+    left: 150px;
+    top: 30px;
+}
+
+footer p {
+    color: white;
+    position: absolute;
+    right: 50px;
+    top: 30px;
+}
